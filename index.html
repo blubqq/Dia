@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dia. - Temukan Pasanganmu</title>
+    
+    <!-- Impor Font Kustom -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- Tautkan file CSS eksternal -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1 class="brand">Dia.</h1>
+            <p class="subtitle">Filter kriteria, temukan belahan jiwa.</p>
+        </header>
+
+        <main>
+            <!-- FORM FILTER PENCARIAN -->
+            <div class="filter-container">
+                <form id="searchForm">
+                    <div class="form-group">
+                        <label for="hobi">Kamu suka... (Hobi)</label>
+                        <select id="hobi">
+                            <option value="Musik">Musik</option>
+                            <option value="Olahraga">Olahraga</option>
+                            <option value="Game">Game</option>
+                            <option value="Membaca">Membaca</option>
+                            <option value="Masak">Masak</option>
+                            <option value="Travel">Travel</option>
+                            <option value="Fotografi">Fotografi</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="umur">Dia berumur... (Rentang Umur)</label>
+                        <select id="umur">
+                            <option value="18-22">18 - 22 Tahun</option>
+                            <option value="23-27">23 - 27 Tahun</option>
+                            <option value="28-32">28 - 32 Tahun</option>
+                            <option value="33+">33+ Tahun</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="zodiak">Bintangnya... (Zodiak)</label>
+                        <select id="zodiak">
+                            <option value="Aries">Aries</option>
+                            <option value="Taurus">Taurus</option>
+                            <option value="Gemini">Gemini</option>
+                            <option value="Cancer">Cancer</option>
+                            <option value="Leo">Leo</option>
+                            <option value="Virgo">Virgo</option>
+                            <option value="Libra">Libra</option>
+                            <option valueM="Scorpio">Scorpio</option>
+                            <option value="Sagittarius">Sagittarius</option>
+                            <option value="Capricorn">Capricorn</option>
+                            <option value="Aquarius">Aquarius</option>
+                            <option value="Pisces">Pisces</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="shio">Shio-nya... (Shio)</label>
+                        <select id="shio">
+                            <option value="Tikus">Tikus</option>
+                            <option value="Kerbau">Kerbau</option>
+                            <option value="Macan">Macan</option>
+                            <option value="Kelinci">Kelinci</option>
+                            <option value="Naga">Naga</option>
+                            <option value="Ular">Ular</option>
+                            <option value="Kuda">Kuda</option>
+                            <option value="Kambing">Kambing</option>
+                            <option value="Monyet">Monyet</option>
+                            <option value="Ayam">Ayam</option>
+                            <option value="Anjing">Anjing</option>
+                            <option value="Babi">Babi</option>
+                        </select>
+                    </div>
+
+                    <button type="submit">Cari Jodoh Saya</button>
+                </form>
+            </div>
+
+            <!-- KONTAINER HASIL PENCARIAN -->
+            <div id="results" class="results-container">
+                <!-- Hasil akan diisi oleh JavaScript -->
+            </div>
+
+            <!-- PESAN JIKA TIDAK KETEMU -->
+            <div id="noResultsMessage">
+                Yah, "Dia." yang kamu cari belum ketemu. Coba ganti filternya, yuk!
+            </div>
+        </main>
+    </div>
+
+    <!-- Tautkan file JavaScript eksternal di akhir body -->
+    <script src="script.js"></script>
+</body>
+</html>
